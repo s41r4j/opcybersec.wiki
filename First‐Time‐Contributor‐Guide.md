@@ -1,4 +1,4 @@
-# First-time Contributor Guide
+# First Time Contributor Guide
 
 Welcome to the Cyber Security community! We're excited to have you on board as a first-time contributor. Whether you're an experienced cybersecurity expert or just getting started, this guide will help you make your first contribution and get acquainted with our project.
 
